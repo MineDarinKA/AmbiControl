@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+settings.json
+*.log
+
+build/
+dist/
+*.spec
+*.exe
+
+.vscode/
